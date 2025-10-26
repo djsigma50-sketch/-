@@ -1,0 +1,42 @@
+.take__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  img {
+    width: clamp(3.125rem, -10.511rem + 68.18vw, 40.625rem)
+  }
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+    img {
+      width: 100%;
+    }
+  }
+}
+
+.take__box {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  h1 {
+    font-weight: 400;
+    font-size: clamp(1.875rem, 0.966rem + 4.55vw, 4.375rem);
+    line-height: clamp(1.875rem, 0.557rem + 6.59vw, 5.5rem);
+    letter-spacing: 3.2px;
+    margin-bottom: 40px;
+  }
+  h1 span {
+    font-weight: 900;
+  }
+}
+
+.take__images {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  img {
+    width: 30px;
+  }
+}
